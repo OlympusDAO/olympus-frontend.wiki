@@ -1,1 +1,1 @@
-Welcome to the olympus-frontend wiki!
+Welcome to the `olympus-frontend` wiki. Check out the TypeScript Refactor General Guidelines page for some guidelines for the refactor.
