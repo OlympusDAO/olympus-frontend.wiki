@@ -94,6 +94,7 @@ I doubt we will be doing this very much though.
 
 10. Do not use `Number`, `String`, `Boolean`, `Symbol` and `Object`, these are not types, they are JS primitives.
 11. Use `readonly` for interface properties if the intent is immutability of that property.
+12. Include interfaces at the top of the files after the imports.
 
 ## Further reading
 - A quick primer on TS: https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
