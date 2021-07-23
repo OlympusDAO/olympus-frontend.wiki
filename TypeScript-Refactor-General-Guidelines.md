@@ -95,6 +95,7 @@ I doubt we will be doing this very much though.
 10. Do not use `Number`, `String`, `Boolean`, `Symbol` and `Object`, these are not types, they are JS primitives.
 11. Use `readonly` for interface properties if the intent is immutability of that property.
 12. Include interfaces at the top of the files after the imports.
+13. When refactoring, it's best to change the extension type and commit, then make changes on these files and commit again. This allows others to see the others (and yourself) to see the changes you made in the refactor.
 
 ## Further reading
 - A quick primer on TS: https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
